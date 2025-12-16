@@ -1,0 +1,6 @@
+- [ ] Rename the directory from `my-nec-chatbot` to `nec`.
+- [ ] Create `src/components/` directory in the new `nec/` directory.
+- [ ] Move `NECChatbot.jsx` from `src/` to `src/components/`.
+- [ ] Move `tailwind.config.cjs` from `src/` to the root.
+- [ ] Create `postcss.config.cjs` at the root.
+- [ ] Remove `App.css` from `src/`.
